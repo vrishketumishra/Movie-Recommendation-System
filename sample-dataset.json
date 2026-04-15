@@ -1,0 +1,72 @@
+﻿[
+  {
+    "itemId": "M101",
+    "title": "Edge of Tomorrow",
+    "category": "Sci-Fi",
+    "tags": ["action", "time-loop", "aliens"],
+    "rating": 8.1,
+    "popularityScore": 88,
+    "type": "movie",
+    "duration": 113,
+    "releaseYear": 2014,
+    "director": "Doug Liman"
+  },
+  {
+    "itemId": "M102",
+    "title": "La La Land",
+    "category": "Romance",
+    "tags": ["music", "drama", "hollywood"],
+    "rating": 8.0,
+    "popularityScore": 81,
+    "type": "movie",
+    "duration": 128,
+    "releaseYear": 2016,
+    "director": "Damien Chazelle"
+  },
+  {
+    "itemId": "C201",
+    "title": "Data Structures in JavaScript",
+    "category": "Programming",
+    "tags": ["javascript", "dsa", "coding"],
+    "rating": 8.7,
+    "popularityScore": 86,
+    "difficultyLevel": "Intermediate",
+    "type": "course",
+    "durationHours": 16,
+    "provider": "DevAcademy"
+  },
+  {
+    "itemId": "C202",
+    "title": "Intro to Recommendation Systems",
+    "category": "AI",
+    "tags": ["ml", "recommender", "python"],
+    "rating": 8.9,
+    "popularityScore": 84,
+    "difficultyLevel": "Intermediate",
+    "type": "course",
+    "durationHours": 14,
+    "provider": "ML School"
+  },
+  {
+    "itemId": "P301",
+    "title": "4K Action Camera",
+    "category": "Electronics",
+    "tags": ["camera", "travel", "video"],
+    "rating": 7.9,
+    "popularityScore": 83,
+    "difficultyLevel": "Beginner",
+    "type": "product",
+    "brand": "CapturePro"
+  },
+  {
+    "itemId": "P302",
+    "title": "Ergonomic Office Chair",
+    "category": "Furniture",
+    "tags": ["work", "comfort", "home-office"],
+    "rating": 8.3,
+    "popularityScore": 79,
+    "difficultyLevel": "Beginner",
+    "type": "product",
+    "brand": "PosturePlus"
+  }
+]
